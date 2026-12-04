@@ -676,6 +676,24 @@
       "date": "2026-10-04",
       "date_source": "latex_version_file",
       "date_evidence": "version.tex: 2026-10-04"
+    },
+    {
+      "slug": "shocking-future",
+      "title": "Future Shock and the Conceptual Shock Absorber",
+      "report_dir": "shocking-future",
+      "pdf": "shocking-future.pdf",
+      "summary": "An essay on science fiction and serious futuristic literature as rehearsal for technological and institutional change. Toffler, Kurzweil, Heinlein, Drexler, and Banks supply different habits of thought; Steve Eisman's asteroid-mining remark illustrates the category error of treating an idea's appearance in fiction as evidence against its physical feasibility, independently of whether his conclusion is correct.",
+      "themes": [
+        "Culture",
+        "AI",
+        "Philosophy",
+        "Education"
+      ],
+      "published": true,
+      "date": "2026-12-04",
+      "date_source": "latex_date_command",
+      "date_evidence": "shocking-future.tex: date{4 December 2026}",
+      "order": 360
     }
   ]
 }
