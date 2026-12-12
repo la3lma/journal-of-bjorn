@@ -146,6 +146,12 @@ def paper_page(paper: dict) -> str:
     simulator_url = paper.get("simulator_url", "").strip()
     simulator_preview = paper.get("simulator_preview", "").strip()
     simulator_preview_block = ""
+    article_block = ""
+    if article := paper.get("article", "").strip():
+        article_path = (ROOT / article).resolve()
+        if not article_path.is_relative_to((ROOT / "articles").resolve()):
+            raise ValueError("Article sources must be inside articles/")
+        article_block = article_path.read_text(encoding="utf-8").strip() + "\n\n## Full report\n\n"
     if simulator_url and simulator_preview:
         simulator_preview_block = f"""
 ## Simulator
@@ -165,7 +171,7 @@ def paper_page(paper: dict) -> str:
 
 {simulator_preview_block}
 
-![First page preview](../assets/thumbs/{slug}.png){{ .paper-thumb-large }}
+{article_block}![First page preview](../assets/thumbs/{slug}.png){{ .paper-thumb-large }}
 
 ## Inline Reader
 

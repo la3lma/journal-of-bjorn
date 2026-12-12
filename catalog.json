@@ -711,6 +711,24 @@
       "date": "2026-12-12",
       "date_source": "latex_date_command",
       "date_evidence": "digital-representasjon.tex: 12. desember 2026"
+    },
+    {
+      "slug": "music-score-analysis",
+      "title": "Listening More Deeply to Shostakovich: Alondra de la Parra's Score Map",
+      "report_dir": "music-score-analysis",
+      "pdf": "music-score-analysis.pdf",
+      "article": "articles/music-score-analysis.md",
+      "summary": "Alondra de la Parra's handwritten map of Shostakovich's Fifth prompted me to explore how a conductor's analytical score study can deepen listening. A descriptive report, a mosaic of her diagram, and a reading route into the tradition behind the method.",
+      "themes": [
+        "Music",
+        "Music Analysis",
+        "Listening"
+      ],
+      "published": true,
+      "date": "2026-12-12",
+      "date_source": "latex_date_command",
+      "date_evidence": "music-score-analysis.tex: date{12 December 2026}",
+      "order": 380
     }
   ]
 }
