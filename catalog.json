@@ -694,6 +694,23 @@
       "date_source": "latex_date_command",
       "date_evidence": "shocking-future.tex: date{4 December 2026}",
       "order": 360
+    },
+    {
+      "slug": "digital-representasjon",
+      "title": "Vi trenger en rett til digital representasjon",
+      "report_dir": "digital-representasjon",
+      "pdf": "digital-representasjon.pdf",
+      "summary": "Den som rettslig kan la seg representere, skal også kunne gjøre det digitalt, uten å overlate sin elektroniske identitet til andre. Artikkelen foreslår et lovarbeid som gjør dette mulig i offentlige og private digitale tjenester.",
+      "themes": [
+        "Policy",
+        "Norway",
+        "Digital Inclusion"
+      ],
+      "order": 370,
+      "published": true,
+      "date": "2026-12-12",
+      "date_source": "latex_date_command",
+      "date_evidence": "digital-representasjon.tex: 12. desember 2026"
     }
   ]
 }
