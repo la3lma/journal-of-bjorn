@@ -729,6 +729,24 @@
       "date_source": "latex_date_command",
       "date_evidence": "music-score-analysis.tex: date{12 December 2026}",
       "order": 380
+    },
+    {
+      "slug": "ai-and-dune-future-shock",
+      "title": "The Place We Cannot Look: AI, Dune, and Forty Years of Future Shock",
+      "report_dir": "ai-and-dune-future-shock",
+      "pdf": "ai-and-dune-future-shock.pdf",
+      "article": "articles/ai-and-dune-future-shock.md",
+      "summary": "Forty years of following AI, from student conversations with Kristen Nygaard in Oslo to today's widespread surprise, lead into science fiction as preparation for future shock. Dune's Bene Gesserit, Spacing Guild and Golden Path illuminate the relationships between intelligence, institutional blind spots, dependence and power.",
+      "themes": [
+        "AI",
+        "Culture",
+        "Philosophy"
+      ],
+      "published": true,
+      "date": "2026-12-19",
+      "date_source": "latex_date_command",
+      "date_evidence": "latex-header.tex: date{19 December 2026}",
+      "order": 390
     }
   ]
 }

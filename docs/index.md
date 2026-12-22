@@ -366,6 +366,50 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     [Open Page](papers/microscope-window-sensor.md) · [Open PDF](pdf/microscope-window-sensor.pdf) · <a href="pdf/microscope-window-sensor.pdf" download>Download</a>
 
+-   [![Future Shock and the Conceptual Shock Absorber preview](assets/thumbs/shocking-future.png)](papers/shocking-future.md)
+    **[Future Shock and the Conceptual Shock Absorber](papers/shocking-future.md)**
+
+    An essay on science fiction and serious futuristic literature as rehearsal for technological and institutional change. Toffler, Kurzweil, Heinlein, Drexler, and Banks supply different habits of thought; Steve Eisman's asteroid-mining remark illustrates the category error of treating an idea's appearance in fiction as evidence against its physical feasibility, independently of whether his conclusion is correct.
+
+    *Date: 2026-12-04*
+
+    [Culture](themes/culture.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Philosophy](themes/philosophy.md){ .theme-chip } [Education](themes/education.md){ .theme-chip }
+
+    [Open Page](papers/shocking-future.md) · [Open PDF](pdf/shocking-future.pdf) · <a href="pdf/shocking-future.pdf" download>Download</a>
+
+-   [![Vi trenger en rett til digital representasjon preview](assets/thumbs/digital-representasjon.png)](papers/digital-representasjon.md)
+    **[Vi trenger en rett til digital representasjon](papers/digital-representasjon.md)**
+
+    Den som rettslig kan la seg representere, skal også kunne gjøre det digitalt, uten å overlate sin elektroniske identitet til andre. Artikkelen foreslår et lovarbeid som gjør dette mulig i offentlige og private digitale tjenester.
+
+    *Date: 2026-12-12*
+
+    [Policy](themes/policy.md){ .theme-chip } [Norway](themes/norway.md){ .theme-chip } [Digital Inclusion](themes/digital-inclusion.md){ .theme-chip }
+
+    [Open Page](papers/digital-representasjon.md) · [Open PDF](pdf/digital-representasjon.pdf) · <a href="pdf/digital-representasjon.pdf" download>Download</a>
+
+-   [![Listening More Deeply to Shostakovich: Alondra de la Parra's Score Map preview](assets/thumbs/music-score-analysis.png)](papers/music-score-analysis.md)
+    **[Listening More Deeply to Shostakovich: Alondra de la Parra's Score Map](papers/music-score-analysis.md)**
+
+    Alondra de la Parra's handwritten map of Shostakovich's Fifth prompted me to explore how a conductor's analytical score study can deepen listening. A descriptive report, a mosaic of her diagram, and a reading route into the tradition behind the method.
+
+    *Date: 2026-12-12*
+
+    [Music](themes/music.md){ .theme-chip } [Music Analysis](themes/music-analysis.md){ .theme-chip } [Listening](themes/listening.md){ .theme-chip }
+
+    [Open Page](papers/music-score-analysis.md) · [Open PDF](pdf/music-score-analysis.pdf) · <a href="pdf/music-score-analysis.pdf" download>Download</a>
+
+-   [![The Place We Cannot Look: AI, Dune, and Forty Years of Future Shock preview](assets/thumbs/ai-and-dune-future-shock.png)](papers/ai-and-dune-future-shock.md)
+    **[The Place We Cannot Look: AI, Dune, and Forty Years of Future Shock](papers/ai-and-dune-future-shock.md)**
+
+    Forty years of following AI, from student conversations with Kristen Nygaard in Oslo to today's widespread surprise, lead into science fiction as preparation for future shock. Dune's Bene Gesserit, Spacing Guild and Golden Path illuminate the relationships between intelligence, institutional blind spots, dependence and power.
+
+    *Date: 2026-12-19*
+
+    [AI](themes/ai.md){ .theme-chip } [Culture](themes/culture.md){ .theme-chip } [Philosophy](themes/philosophy.md){ .theme-chip }
+
+    [Open Page](papers/ai-and-dune-future-shock.md) · [Open PDF](pdf/ai-and-dune-future-shock.pdf) · <a href="pdf/ai-and-dune-future-shock.pdf" download>Download</a>
+
 </div>
 
 ## Browse by Theme
