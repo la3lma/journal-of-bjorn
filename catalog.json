@@ -785,6 +785,26 @@
       "date_source": "latex_version_file",
       "date_evidence": "version.tex: 2026-12-28-01:46:12-CET-c03c6d09-main",
       "order": 410
+    },
+    {
+      "slug": "norway-and-the-economics-of-ai",
+      "title": "Abundance Without Wages? Structural Boundaries for Norwegian Strategy, Welfare, and Sovereignty When Compute Pins Down Human Labor",
+      "report_dir": "norway-and-the-economics-of-ai",
+      "pdf": "norway-and-the-economics-of-ai.pdf",
+      "summary": "Maps six structural envelopes within which Norway's response to post-Ricardian AI wage-pinning must fit: macro-fiscal closure using the NOK 22.7 trillion sovereign wealth fund as a global AI-equity hedge alongside 1909/1971 compute-energy concessions, a four-archetype strategic option test, live SSB/NAV phase-transition telemetry, state-contingent Handlingsregelen 2.0 quadripartite triggers, and dual-scale territorial/Nordic sovereignty.",
+      "themes": [
+        "Norway",
+        "Economics",
+        "AI",
+        "Policy",
+        "Compute",
+        "Welfare State"
+      ],
+      "published": true,
+      "date": "2026-12-28",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-12-28-02:00:03-CET-c03c6d09-main",
+      "order": 420
     }
   ]
 }
