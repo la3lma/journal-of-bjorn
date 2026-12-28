@@ -410,6 +410,28 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     [Open Page](papers/ai-and-dune-future-shock.md) · [Open PDF](pdf/ai-and-dune-future-shock.pdf) · <a href="pdf/ai-and-dune-future-shock.pdf" download>Download</a>
 
+-   [![When Compute Pins Wages: AI Pricing, Reproducible Intelligence, and the Limits of Ricardian Comparative Advantage preview](assets/thumbs/economics-of-ai.png)](papers/economics-of-ai.md)
+    **[When Compute Pins Wages: AI Pricing, Reproducible Intelligence, and the Limits of Ricardian Comparative Advantage](papers/economics-of-ai.md)**
+
+    A critical review and cross-paper synthesis of nine 2025-2026 economics papers (Imas, Koh & Legg; Groh; Restrepo; Barnett; Mazerolle; Lindenlaub et al.; Althoff & Reichardt; De Freitas et al.; and Gill & Norman) examining when user/compute-cost comparative advantage governs workplace AI adoption and when elastic compute replication, Coasean firm phase transitions, and bottleneck automation cap real labor gains and pin wages to compute costs.
+
+    *Date: 2026-12-28*
+
+    [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Comparative Advantage](themes/comparative-advantage.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Policy](themes/policy.md){ .theme-chip }
+
+    [Open Page](papers/economics-of-ai.md) · [Open PDF](pdf/economics-of-ai.pdf) · <a href="pdf/economics-of-ai.pdf" download>Download</a>
+
+-   [![Presentation: When Compute Pins Wages — Compute Pricing and Ricardian Comparative Advantage preview](assets/thumbs/economics-of-ai-presentation.png)](papers/economics-of-ai-presentation.md)
+    **[Presentation: When Compute Pins Wages — Compute Pricing and Ricardian Comparative Advantage](papers/economics-of-ai-presentation.md)**
+
+    Companion 20-slide 16:9 presentation profiling nine 2025-2026 economics-of-AI papers individually, contrasting Coasean firm sorting, strategic API pricing learning traps, Ricardo's 27/20 ceiling, short-run workplace adoption, and quality-ceiling contest paradoxes.
+
+    *Date: 2026-12-28*
+
+    [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Comparative Advantage](themes/comparative-advantage.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Presentation](themes/presentation.md){ .theme-chip }
+
+    [Open Page](papers/economics-of-ai-presentation.md) · [Open PDF](pdf/economics-of-ai-presentation.pdf) · <a href="pdf/economics-of-ai-presentation.pdf" download>Download</a>
+
 </div>
 
 ## Browse by Theme

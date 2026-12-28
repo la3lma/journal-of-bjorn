@@ -747,6 +747,44 @@
       "date_source": "latex_date_command",
       "date_evidence": "latex-header.tex: date{19 December 2026}",
       "order": 390
+    },
+    {
+      "slug": "economics-of-ai",
+      "title": "When Compute Pins Wages: AI Pricing, Reproducible Intelligence, and the Limits of Ricardian Comparative Advantage",
+      "report_dir": "economics-of-ai",
+      "pdf": "economics-of-ai.pdf",
+      "summary": "A critical review and cross-paper synthesis of nine 2025-2026 economics papers (Imas, Koh & Legg; Groh; Restrepo; Barnett; Mazerolle; Lindenlaub et al.; Althoff & Reichardt; De Freitas et al.; and Gill & Norman) examining when user/compute-cost comparative advantage governs workplace AI adoption and when elastic compute replication, Coasean firm phase transitions, and bottleneck automation cap real labor gains and pin wages to compute costs.",
+      "themes": [
+        "Economics",
+        "AI",
+        "Comparative Advantage",
+        "Compute",
+        "Policy"
+      ],
+      "published": true,
+      "date": "2026-12-28",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-12-28-01:46:12-CET-c03c6d09-main",
+      "order": 400
+    },
+    {
+      "slug": "economics-of-ai-presentation",
+      "title": "Presentation: When Compute Pins Wages — Compute Pricing and Ricardian Comparative Advantage",
+      "report_dir": "economics-of-ai",
+      "pdf": "economics-of-ai-presentation.pdf",
+      "summary": "Companion 20-slide 16:9 presentation profiling nine 2025-2026 economics-of-AI papers individually, contrasting Coasean firm sorting, strategic API pricing learning traps, Ricardo's 27/20 ceiling, short-run workplace adoption, and quality-ceiling contest paradoxes.",
+      "themes": [
+        "Economics",
+        "AI",
+        "Comparative Advantage",
+        "Compute",
+        "Presentation"
+      ],
+      "published": true,
+      "date": "2026-12-28",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-12-28-01:46:12-CET-c03c6d09-main",
+      "order": 410
     }
   ]
 }
