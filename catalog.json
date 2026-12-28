@@ -805,6 +805,26 @@
       "date_source": "latex_version_file",
       "date_evidence": "version.tex: 2026-12-28-02:00:03-CET-c03c6d09-main",
       "order": 420
+    },
+    {
+      "slug": "corl-2026-robotics-review",
+      "title": "Beyond Short-Context VLAs: World-Action Models, Fast-Weight Memory, Differentiable Dynamics, and the Evaluation Reckoning in Late-2026 Robot Learning",
+      "report_dir": "corl-2026-robotics-review",
+      "pdf": "corl-2026-robotics-review.pdf",
+      "summary": "A primary-source technical review of seven landmark late-2026 robot-learning papers and whitepapers (RoboTTT, SuperMimic, Jiang et al.'s manipulation benchmark audit, NVIDIA GEAR GR00T 2, GRAIL, Play2Perfect, and Physical Intelligence's RL Token / RLT) situated within the CoRL 2026 Austin keynote program. Pairs per-paper architectural and diagnostic illustrations with four synthesis graphics across multi-timescale control stacks, the 2026 world-model triad, fast-weight context scaling, contact-phase RL post-training, zero-teleoperation cross-adaptation, and blinded Elo / calibrated digital-twin evaluation.",
+      "themes": [
+        "Robotics",
+        "Embodied AI",
+        "Physical Intelligence",
+        "Humanoids",
+        "Machine Learning",
+        "Survey"
+      ],
+      "published": true,
+      "date": "2026-12-26",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-12-26-12:27:16-CET-bcea6eb4-main",
+      "order": 430
     }
   ]
 }
