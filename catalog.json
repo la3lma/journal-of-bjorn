@@ -833,6 +833,102 @@
       "date_source": "latex_version_file",
       "date_evidence": "version.tex: 2026-12-26-12:27:16-CET-bcea6eb4-main",
       "order": 430
+    },
+    {
+      "slug": "robot-metaphors",
+      "title": "Beyond Automation: New Metaphors for the Future Roles of Robots",
+      "report_dir": "robot-metaphors",
+      "pdf": "robot-metaphors.pdf",
+      "summary": "Introduces five metaphors reimagining robots beyond single-task factory automation—facilitation fields (personal robotic entourages that prepare and reset human environments), ambient robotic ecologies, cognitive co-pilots, swarm synergy, and adaptive shapeshifters—evaluated across safety, economic, ecological, agency, governance, and security perspectives.",
+      "themes": [
+        "Facilitation-Field Economics",
+        "Robotics",
+        "Embodied AI",
+        "Systems Thinking",
+        "Philosophy"
+      ],
+      "published": true,
+      "date": "2026-03-07",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-03-07 0b81863",
+      "order": 440
+    },
+    {
+      "slug": "bootstrapping-facilitation-field",
+      "title": "Bootstrapping a Unified “Facilitation Field” for Robots and Agents",
+      "report_dir": "robot-metaphors",
+      "pdf": "bootstrapping-facilitation-field.pdf",
+      "summary": "A technical interoperability study examining how existing robotics, industrial, multi-agent, and smart-environment protocols (ROS 2/DDS, OPC UA, MTConnect, FIPA/JADE, Matter, and MQTT) can be bridged to bootstrap a unified facilitation field across heterogeneous devices and robots.",
+      "themes": [
+        "Facilitation-Field Economics",
+        "Robotics",
+        "ROS2",
+        "Systems Design",
+        "Architecture"
+      ],
+      "published": true,
+      "date": "2025-10-27",
+      "date_source": "latex_version_file",
+      "date_evidence": "PDF build stamp: 2025-10-27 945d391",
+      "order": 450
+    },
+    {
+      "slug": "facilitation-field-business-plan",
+      "title": "Pre-Business Plan for Facilitation Field Technology: A Lean Canvas Approach",
+      "report_dir": "robot-metaphors",
+      "pdf": "facilitation-field-business-plan.pdf",
+      "summary": "Applies Lean Canvas methodology and an explicit decision-critical assumption register to translate the facilitation-field concept into demonstrable in-domicile pilots, ecosystem partnerships, unit-cost targets, and European regulatory/standardization pathways.",
+      "themes": [
+        "Facilitation-Field Economics",
+        "Robotics",
+        "Strategy",
+        "Industrial Strategy",
+        "Systems Design"
+      ],
+      "published": true,
+      "date": "2026-03-07",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-03-07 0b81863",
+      "order": 460
+    },
+    {
+      "slug": "facilitation-and-manifestation",
+      "title": "From Facilitation Fields to Manifestation: Late-Binding Economics, Feedstock--Design Networks, and the Boundaries of AI-Driven Abundance",
+      "report_dir": "facilitation-and-manifestation",
+      "pdf": "facilitation-and-manifestation.pdf",
+      "summary": "Formalizes the conjugate relationship between facilitation fields (the poised, uncommitted supply-side substrate of compute, world models, actuators, watts, and versatile feedstocks) and manifestation (N=1 demand-side late binding via a four-stage Wish Compilation Stack) paired with entropy-aligned demanifestation, the 'vitamin' boundary, positional signaling, artistic prototypes, and circular sorting.",
+      "themes": [
+        "Facilitation-Field Economics",
+        "Economics",
+        "AI",
+        "Robotics",
+        "Supply Chain",
+        "Systems Thinking"
+      ],
+      "published": true,
+      "date": "2026-12-28",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-12-28-01:11:06-CET-c03c6d09-main",
+      "order": 470
+    },
+    {
+      "slug": "vitamin-and-late-binding-canvas",
+      "title": "Vitamin & Late-Binding Discovery Canvas (1-Page Field Worksheet)",
+      "report_dir": "facilitation-and-manifestation",
+      "pdf": "vitamin-and-late-binding-canvas.pdf",
+      "summary": "Companion one-page A4 landscape practitioner worksheet to 'From Facilitation Fields to Manifestation' for mapping digital recipes, Tier-0 physical 'vitamins', late-binding Customer Order Decoupling Points (CODP), reversible end-of-life demanufacturing loops, and three tabletop falsification prompts.",
+      "themes": [
+        "Facilitation-Field Economics",
+        "Supply Chain",
+        "Robotics",
+        "Systems Design",
+        "Reverse Logistics"
+      ],
+      "published": true,
+      "date": "2026-12-28",
+      "date_source": "latex_version_file",
+      "date_evidence": "version.tex: 2026-12-28-01:11:06-CET-c03c6d09-main",
+      "order": 480
     }
   ],
   "themes_meta": {
@@ -853,10 +949,14 @@
           ]
         },
         {
-          "title": "II. Late-Binding Production, Reversible Flows, and Coasean Firm Disaggregation",
-          "blurb": "Poised facilitation fields, N=1 manifestation, entropy-aligned sorting in closed-loop material flow networks, and the disaggregation of Chandlerian firms.",
+          "title": "II. Facilitation Fields, Late-Binding Production, Reversible Flows, and Coasean Disaggregation",
+          "blurb": "Origin and protocol bootstrapping of poised facilitation fields, lean-canvas venture design, N=1 manifestation via the Wish Compilation Stack, entropy-aligned sorting in closed-loop material flow networks, and the disaggregation of Chandlerian firms.",
           "slugs": [
+            "robot-metaphors",
+            "bootstrapping-facilitation-field",
+            "facilitation-field-business-plan",
             "facilitation-and-manifestation",
+            "vitamin-and-late-binding-canvas",
             "value-of-sorting",
             "coasean-firm-disaggregation"
           ]

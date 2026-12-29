@@ -13,3 +13,9 @@
   A strategic thought experiment on what happens when future nuclear states pursue survivability through AI-enabled autonomy, distributed concealment, and drone-era delivery concepts instead of the classical triad.
   [Autonomous Weapons](../themes/autonomous-weapons.md){ .theme-chip } [Deterrence](../themes/deterrence.md){ .theme-chip } [Strategic Stability](../themes/strategic-stability.md){ .theme-chip } [Strategy](../themes/strategy.md){ .theme-chip }
   [Open Page](../papers/drone-based-nuclear-deterrence.md) · [Open PDF](../pdf/drone-based-nuclear-deterrence.pdf) · <a href="../pdf/drone-based-nuclear-deterrence.pdf" download>Download</a>
+
+- **[Pre-Business Plan for Facilitation Field Technology: A Lean Canvas Approach](../papers/facilitation-field-business-plan.md)**
+  Date: 2026-03-07
+  Applies Lean Canvas methodology and an explicit decision-critical assumption register to translate the facilitation-field concept into demonstrable in-domicile pilots, ecosystem partnerships, unit-cost targets, and European regulatory/standardization pathways.
+  [Facilitation-Field Economics](../themes/facilitation-field-economics.md){ .theme-chip } [Robotics](../themes/robotics.md){ .theme-chip } [Strategy](../themes/strategy.md){ .theme-chip } [Industrial Strategy](../themes/industrial-strategy.md){ .theme-chip } [Systems Design](../themes/systems-design.md){ .theme-chip }
+  [Open Page](../papers/facilitation-field-business-plan.md) · [Open PDF](../pdf/facilitation-field-business-plan.pdf) · <a href="../pdf/facilitation-field-business-plan.pdf" download>Download</a>

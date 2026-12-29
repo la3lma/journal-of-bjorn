@@ -454,10 +454,65 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     [Open Page](papers/corl-2026-robotics-review.md) · [Open PDF](pdf/corl-2026-robotics-review.pdf) · <a href="pdf/corl-2026-robotics-review.pdf" download>Download</a>
 
+-   [![Beyond Automation: New Metaphors for the Future Roles of Robots preview](assets/thumbs/robot-metaphors.png)](papers/robot-metaphors.md)
+    **[Beyond Automation: New Metaphors for the Future Roles of Robots](papers/robot-metaphors.md)**
+
+    Introduces five metaphors reimagining robots beyond single-task factory automation—facilitation fields (personal robotic entourages that prepare and reset human environments), ambient robotic ecologies, cognitive co-pilots, swarm synergy, and adaptive shapeshifters—evaluated across safety, economic, ecological, agency, governance, and security perspectives.
+
+    *Date: 2026-03-07*
+
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Robotics](themes/robotics.md){ .theme-chip } [Embodied AI](themes/embodied-ai.md){ .theme-chip } [Systems Thinking](themes/systems-thinking.md){ .theme-chip } [Philosophy](themes/philosophy.md){ .theme-chip }
+
+    [Open Page](papers/robot-metaphors.md) · [Open PDF](pdf/robot-metaphors.pdf) · <a href="pdf/robot-metaphors.pdf" download>Download</a>
+
+-   [![Bootstrapping a Unified “Facilitation Field” for Robots and Agents preview](assets/thumbs/bootstrapping-facilitation-field.png)](papers/bootstrapping-facilitation-field.md)
+    **[Bootstrapping a Unified “Facilitation Field” for Robots and Agents](papers/bootstrapping-facilitation-field.md)**
+
+    A technical interoperability study examining how existing robotics, industrial, multi-agent, and smart-environment protocols (ROS 2/DDS, OPC UA, MTConnect, FIPA/JADE, Matter, and MQTT) can be bridged to bootstrap a unified facilitation field across heterogeneous devices and robots.
+
+    *Date: 2025-10-27*
+
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Robotics](themes/robotics.md){ .theme-chip } [ROS2](themes/ros2.md){ .theme-chip } [Systems Design](themes/systems-design.md){ .theme-chip } [Architecture](themes/architecture.md){ .theme-chip }
+
+    [Open Page](papers/bootstrapping-facilitation-field.md) · [Open PDF](pdf/bootstrapping-facilitation-field.pdf) · <a href="pdf/bootstrapping-facilitation-field.pdf" download>Download</a>
+
+-   [![Pre-Business Plan for Facilitation Field Technology: A Lean Canvas Approach preview](assets/thumbs/facilitation-field-business-plan.png)](papers/facilitation-field-business-plan.md)
+    **[Pre-Business Plan for Facilitation Field Technology: A Lean Canvas Approach](papers/facilitation-field-business-plan.md)**
+
+    Applies Lean Canvas methodology and an explicit decision-critical assumption register to translate the facilitation-field concept into demonstrable in-domicile pilots, ecosystem partnerships, unit-cost targets, and European regulatory/standardization pathways.
+
+    *Date: 2026-03-07*
+
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Robotics](themes/robotics.md){ .theme-chip } [Strategy](themes/strategy.md){ .theme-chip } [Industrial Strategy](themes/industrial-strategy.md){ .theme-chip } [Systems Design](themes/systems-design.md){ .theme-chip }
+
+    [Open Page](papers/facilitation-field-business-plan.md) · [Open PDF](pdf/facilitation-field-business-plan.pdf) · <a href="pdf/facilitation-field-business-plan.pdf" download>Download</a>
+
+-   [![From Facilitation Fields to Manifestation: Late-Binding Economics, Feedstock--Design Networks, and the Boundaries of AI-Driven Abundance preview](assets/thumbs/facilitation-and-manifestation.png)](papers/facilitation-and-manifestation.md)
+    **[From Facilitation Fields to Manifestation: Late-Binding Economics, Feedstock--Design Networks, and the Boundaries of AI-Driven Abundance](papers/facilitation-and-manifestation.md)**
+
+    Formalizes the conjugate relationship between facilitation fields (the poised, uncommitted supply-side substrate of compute, world models, actuators, watts, and versatile feedstocks) and manifestation (N=1 demand-side late binding via a four-stage Wish Compilation Stack) paired with entropy-aligned demanifestation, the 'vitamin' boundary, positional signaling, artistic prototypes, and circular sorting.
+
+    *Date: 2026-12-28*
+
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Robotics](themes/robotics.md){ .theme-chip } [Supply Chain](themes/supply-chain.md){ .theme-chip } [Systems Thinking](themes/systems-thinking.md){ .theme-chip }
+
+    [Open Page](papers/facilitation-and-manifestation.md) · [Open PDF](pdf/facilitation-and-manifestation.pdf) · <a href="pdf/facilitation-and-manifestation.pdf" download>Download</a>
+
+-   [![Vitamin & Late-Binding Discovery Canvas (1-Page Field Worksheet) preview](assets/thumbs/vitamin-and-late-binding-canvas.png)](papers/vitamin-and-late-binding-canvas.md)
+    **[Vitamin & Late-Binding Discovery Canvas (1-Page Field Worksheet)](papers/vitamin-and-late-binding-canvas.md)**
+
+    Companion one-page A4 landscape practitioner worksheet to 'From Facilitation Fields to Manifestation' for mapping digital recipes, Tier-0 physical 'vitamins', late-binding Customer Order Decoupling Points (CODP), reversible end-of-life demanufacturing loops, and three tabletop falsification prompts.
+
+    *Date: 2026-12-28*
+
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Supply Chain](themes/supply-chain.md){ .theme-chip } [Robotics](themes/robotics.md){ .theme-chip } [Systems Design](themes/systems-design.md){ .theme-chip } [Reverse Logistics](themes/reverse-logistics.md){ .theme-chip }
+
+    [Open Page](papers/vitamin-and-late-binding-canvas.md) · [Open PDF](pdf/vitamin-and-late-binding-canvas.pdf) · <a href="pdf/vitamin-and-late-binding-canvas.pdf" download>Download</a>
+
 </div>
 
 ## Browse by Theme
 
-- **Featured Series:** [Facilitation-Field Economics (6 papers)](themes/facilitation-field-economics.md) — Late-binding production, value-network inversion, post-Ricardian factor rents, Coasean firm disaggregation, and political sovereignty when cognitive and physical agency become elastically reproducible.
+- **Featured Series:** [Facilitation-Field Economics (11 papers)](themes/facilitation-field-economics.md) — Late-binding production, value-network inversion, post-Ricardian factor rents, Coasean firm disaggregation, and political sovereignty when cognitive and physical agency become elastically reproducible.
 
 [Open themes index](themes/index.md)
