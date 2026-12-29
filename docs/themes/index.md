@@ -2,6 +2,12 @@
 
 Click a theme to browse matching papers.
 
+## Featured Research Series
+
+- **[Facilitation-Field Economics (6)](facilitation-field-economics.md)** — Late-binding production, value-network inversion, post-Ricardian factor rents, Coasean firm disaggregation, and political sovereignty when cognitive and physical agency become elastically reproducible.
+
+## All Themes
+
 - [3D Representation (1)](3d-representation.md)
 - [Acoustic Sensing (1)](acoustic-sensing.md)
 - [AGI Risk (1)](agi-risk.md)
@@ -33,6 +39,7 @@ Click a theme to browse matching papers.
 - [Education (3)](education.md)
 - [Embodied AI (3)](embodied-ai.md)
 - [Ethics (1)](ethics.md)
+- [Facilitation-Field Economics (6)](facilitation-field-economics.md)
 - [Finance (1)](finance.md)
 - [Game Theory (2)](game-theory.md)
 - [Generalization (1)](generalization.md)

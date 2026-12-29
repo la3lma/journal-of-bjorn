@@ -278,6 +278,7 @@
       "pdf": "robot-market-analysis.pdf",
       "summary": "A market-structure essay on diffusion, commoditization, value capture, and geopolitical control points in humanoid robotics.",
       "themes": [
+        "Facilitation-Field Economics",
         "Robotics",
         "Economics",
         "Industrial Strategy",
@@ -332,6 +333,7 @@
       "pdf": "the-future-is-a-game.pdf",
       "summary": "A companion essay on strategic imagination and game-structure framing for future societal design.",
       "themes": [
+        "Facilitation-Field Economics",
         "Futures",
         "Game Theory",
         "Political Economy",
@@ -350,6 +352,7 @@
       "pdf": "the-future-is-too-bleak.pdf",
       "summary": "An essay on escaping the capitalism-vs-marxism binary and reopening future design space.",
       "themes": [
+        "Facilitation-Field Economics",
         "Futures",
         "Political Economy",
         "Essays",
@@ -368,6 +371,7 @@
       "pdf": "the-nansen-mission.pdf",
       "summary": "A mission-style proposal for Norwegian AI sovereignty centered on value capture, data loops, and national capability.",
       "themes": [
+        "Facilitation-Field Economics",
         "AI Policy",
         "Norway",
         "Sovereignty",
@@ -478,6 +482,7 @@
       "pdf": "value-of-sorting.pdf",
       "summary": "A mathematical model of flow networks with sources, processes, consumers, sorting/disassembly operations, and sinks, connected to real economy data. Focuses on determining the value of sorting and disassembly at different network points using established reverse-logistics and closed-loop supply-chain frameworks.",
       "themes": [
+        "Facilitation-Field Economics",
         "Supply Chain",
         "Waste Management",
         "Mathematical Modeling",
@@ -755,6 +760,7 @@
       "pdf": "economics-of-ai.pdf",
       "summary": "A critical review and cross-paper synthesis of nine 2025-2026 economics papers (Imas, Koh & Legg; Groh; Restrepo; Barnett; Mazerolle; Lindenlaub et al.; Althoff & Reichardt; De Freitas et al.; and Gill & Norman) examining when user/compute-cost comparative advantage governs workplace AI adoption and when elastic compute replication, Coasean firm phase transitions, and bottleneck automation cap real labor gains and pin wages to compute costs.",
       "themes": [
+        "Facilitation-Field Economics",
         "Economics",
         "AI",
         "Comparative Advantage",
@@ -774,6 +780,7 @@
       "pdf": "economics-of-ai-presentation.pdf",
       "summary": "Companion 20-slide 16:9 presentation profiling nine 2025-2026 economics-of-AI papers individually, contrasting Coasean firm sorting, strategic API pricing learning traps, Ricardo's 27/20 ceiling, short-run workplace adoption, and quality-ceiling contest paradoxes.",
       "themes": [
+        "Facilitation-Field Economics",
         "Economics",
         "AI",
         "Comparative Advantage",
@@ -793,6 +800,7 @@
       "pdf": "norway-and-the-economics-of-ai.pdf",
       "summary": "Maps six structural envelopes within which Norway's response to post-Ricardian AI wage-pinning must fit: macro-fiscal closure using the NOK 22.7 trillion sovereign wealth fund as a global AI-equity hedge alongside 1909/1971 compute-energy concessions, a four-archetype strategic option test, live SSB/NAV phase-transition telemetry, state-contingent Handlingsregelen 2.0 quadripartite triggers, and dual-scale territorial/Nordic sovereignty.",
       "themes": [
+        "Facilitation-Field Economics",
         "Norway",
         "Economics",
         "AI",
@@ -826,5 +834,45 @@
       "date_evidence": "version.tex: 2026-12-26-12:27:16-CET-bcea6eb4-main",
       "order": 430
     }
-  ]
+  ],
+  "themes_meta": {
+    "facilitation-field-economics": {
+      "title": "Facilitation-Field Economics",
+      "featured": true,
+      "subtitle": "Late-binding production, value-network inversion, post-Ricardian factor rents, Coasean firm disaggregation, and political sovereignty when cognitive and physical agency become elastically reproducible.",
+      "description": "When compute and general-purpose robotics drive the marginal reproduction cost of cognitive and physical labor toward energy, silicon, and electromechanical depreciation, classical Ricardian comparative advantage, fixed-tooling firm boundaries, and wage-tax welfare states hit structural phase transitions. Production shifts from early-bound mass manufacturing toward poised facilitation fields—uncommitted substrates of compute, world models, watts, versatile feedstocks, and actuators—paired with late-bound N=1 manifestation and reversible circular sorting.",
+      "sections": [
+        {
+          "title": "I. Foundations: Reproducible Compute, Robotics, and Value-Network Inversion",
+          "blurb": "How elastic compute pricing, physical robot co-location, and humanoid value-chain commoditization alter comparative advantage and migrate surplus toward bottleneck substrates.",
+          "slugs": [
+            "economics-of-ai",
+            "economics-of-ai-presentation",
+            "economics-of-robotics",
+            "robot-market-analysis"
+          ]
+        },
+        {
+          "title": "II. Late-Binding Production, Reversible Flows, and Coasean Firm Disaggregation",
+          "blurb": "Poised facilitation fields, N=1 manifestation, entropy-aligned sorting in closed-loop material flow networks, and the disaggregation of Chandlerian firms.",
+          "slugs": [
+            "facilitation-and-manifestation",
+            "value-of-sorting",
+            "coasean-firm-disaggregation"
+          ]
+        },
+        {
+          "title": "III. Political Economy and Sovereignty: Commonwealths vs. Automated Patrimonialism",
+          "blurb": "Institutional designs, sovereign capital hedges, and regime trajectories when machine capital decouples material abundance from human wage income.",
+          "slugs": [
+            "norway-and-the-economics-of-ai",
+            "the-nansen-mission",
+            "russia-and-the-economics-of-ai-and-robotics",
+            "the-future-is-too-bleak",
+            "the-future-is-a-game"
+          ]
+        }
+      ]
+    }
+  }
 }

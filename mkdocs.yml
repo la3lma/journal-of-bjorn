@@ -17,7 +17,9 @@ nav:
       - Chronological: papers/chronological.md
       - By Month: papers/by-month/index.md
       - By Year: papers/by-year/index.md
-  - Themes: themes/index.md
+  - Themes:
+      - All Themes: themes/index.md
+      - Facilitation-Field Economics: themes/facilitation-field-economics.md
 
 theme:
   name: material

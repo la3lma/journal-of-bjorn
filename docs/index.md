@@ -164,7 +164,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     *Date: 2026-01-14*
 
-    [Robotics](themes/robotics.md){ .theme-chip } [Economics](themes/economics.md){ .theme-chip } [Industrial Strategy](themes/industrial-strategy.md){ .theme-chip } [Geopolitics](themes/geopolitics.md){ .theme-chip }
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Robotics](themes/robotics.md){ .theme-chip } [Economics](themes/economics.md){ .theme-chip } [Industrial Strategy](themes/industrial-strategy.md){ .theme-chip } [Geopolitics](themes/geopolitics.md){ .theme-chip }
 
     [Open Page](papers/robot-market-analysis.md) · [Open PDF](pdf/robot-market-analysis.pdf) · <a href="pdf/robot-market-analysis.pdf" download>Download</a>
 
@@ -197,7 +197,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     *Date: 2025-11-30*
 
-    [AI Policy](themes/ai-policy.md){ .theme-chip } [Norway](themes/norway.md){ .theme-chip } [Sovereignty](themes/sovereignty.md){ .theme-chip } [Strategy](themes/strategy.md){ .theme-chip }
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [AI Policy](themes/ai-policy.md){ .theme-chip } [Norway](themes/norway.md){ .theme-chip } [Sovereignty](themes/sovereignty.md){ .theme-chip } [Strategy](themes/strategy.md){ .theme-chip }
 
     [Open Page](papers/the-nansen-mission.md) · [Open PDF](pdf/the-nansen-mission.pdf) · <a href="pdf/the-nansen-mission.pdf" download>Download</a>
 
@@ -252,7 +252,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     *Date: 2026-03-02*
 
-    [Supply Chain](themes/supply-chain.md){ .theme-chip } [Waste Management](themes/waste-management.md){ .theme-chip } [Mathematical Modeling](themes/mathematical-modeling.md){ .theme-chip } [Reverse Logistics](themes/reverse-logistics.md){ .theme-chip } [Material Flow Analysis](themes/material-flow-analysis.md){ .theme-chip }
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Supply Chain](themes/supply-chain.md){ .theme-chip } [Waste Management](themes/waste-management.md){ .theme-chip } [Mathematical Modeling](themes/mathematical-modeling.md){ .theme-chip } [Reverse Logistics](themes/reverse-logistics.md){ .theme-chip } [Material Flow Analysis](themes/material-flow-analysis.md){ .theme-chip }
 
     [Open Page](papers/value-of-sorting.md) · [Open PDF](pdf/value-of-sorting.pdf) · <a href="pdf/value-of-sorting.pdf" download>Download</a>
 
@@ -417,7 +417,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     *Date: 2026-12-28*
 
-    [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Comparative Advantage](themes/comparative-advantage.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Policy](themes/policy.md){ .theme-chip }
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Comparative Advantage](themes/comparative-advantage.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Policy](themes/policy.md){ .theme-chip }
 
     [Open Page](papers/economics-of-ai.md) · [Open PDF](pdf/economics-of-ai.pdf) · <a href="pdf/economics-of-ai.pdf" download>Download</a>
 
@@ -428,7 +428,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     *Date: 2026-12-28*
 
-    [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Comparative Advantage](themes/comparative-advantage.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Presentation](themes/presentation.md){ .theme-chip }
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Comparative Advantage](themes/comparative-advantage.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Presentation](themes/presentation.md){ .theme-chip }
 
     [Open Page](papers/economics-of-ai-presentation.md) · [Open PDF](pdf/economics-of-ai-presentation.pdf) · <a href="pdf/economics-of-ai-presentation.pdf" download>Download</a>
 
@@ -439,7 +439,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 
     *Date: 2026-12-28*
 
-    [Norway](themes/norway.md){ .theme-chip } [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Policy](themes/policy.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Welfare State](themes/welfare-state.md){ .theme-chip }
+    [Facilitation-Field Economics](themes/facilitation-field-economics.md){ .theme-chip } [Norway](themes/norway.md){ .theme-chip } [Economics](themes/economics.md){ .theme-chip } [AI](themes/ai.md){ .theme-chip } [Policy](themes/policy.md){ .theme-chip } [Compute](themes/compute.md){ .theme-chip } [Welfare State](themes/welfare-state.md){ .theme-chip }
 
     [Open Page](papers/norway-and-the-economics-of-ai.md) · [Open PDF](pdf/norway-and-the-economics-of-ai.pdf) · <a href="pdf/norway-and-the-economics-of-ai.pdf" download>Download</a>
 
@@ -457,5 +457,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 </div>
 
 ## Browse by Theme
+
+- **Featured Series:** [Facilitation-Field Economics (6 papers)](themes/facilitation-field-economics.md) — Late-binding production, value-network inversion, post-Ricardian factor rents, Coasean firm disaggregation, and political sovereignty when cognitive and physical agency become elastically reproducible.
 
 [Open themes index](themes/index.md)

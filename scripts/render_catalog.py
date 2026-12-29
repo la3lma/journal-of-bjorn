@@ -325,13 +325,43 @@ def theme_map(papers: list[dict]) -> dict[str, dict]:
     return mapping
 
 
-def themes_index(mapping: dict[str, dict]) -> str:
+def themes_index(mapping: dict[str, dict], themes_meta: dict[str, dict] | None = None) -> str:
+    themes_meta = themes_meta or {}
     lines: list[str] = [
         "# Themes",
         "",
         "Click a theme to browse matching papers.",
         "",
     ]
+
+    featured_items = [
+        (slug, meta, mapping[slug])
+        for slug, meta in themes_meta.items()
+        if meta.get("featured") and slug in mapping
+    ]
+    if featured_items:
+        lines.extend(
+            [
+                "## Featured Research Series",
+                "",
+            ]
+        )
+        for slug, meta, item in featured_items:
+            name = meta.get("title") or item["name"]
+            count = len(item["papers"])
+            subtitle = meta.get("subtitle", "").strip()
+            if subtitle:
+                lines.append(f"- **[{name} ({count})]({slug}.md)** — {subtitle}")
+            else:
+                lines.append(f"- **[{name} ({count})]({slug}.md)**")
+        lines.extend(
+            [
+                "",
+                "## All Themes",
+                "",
+            ]
+        )
+
     for item in sorted(mapping.values(), key=lambda x: x["name"].lower()):
         name = item["name"]
         slug = item["slug"]
@@ -341,38 +371,106 @@ def themes_index(mapping: dict[str, dict]) -> str:
     return "\n".join(lines)
 
 
-def theme_page(item: dict) -> str:
+def render_theme_paper_item(paper: dict) -> list[str]:
+    title = paper["title"]
+    slug = paper["slug"]
+    summary = paper["summary"]
+    themes = paper.get("themes", [])
+    links = [f"[Open Page](../papers/{slug}.md)", *action_links(paper, prefix="../")]
+    return [
+        f"- **[{title}](../papers/{slug}.md)**",
+        f"  Date: {paper_date_label(paper)}",
+        f"  {summary}",
+        f"  {chips(themes, prefix='../')}",
+        f"  {' · '.join(links)}",
+        "",
+    ]
+
+
+def theme_page(item: dict, meta: dict | None = None) -> str:
     name = item["name"]
     papers = sorted(item["papers"], key=lambda p: (p.get("order", 10_000), p.get("title", "")))
 
-    lines: list[str] = [
-        f"# Theme: {name}",
+    if not meta:
+        lines: list[str] = [
+            f"# Theme: {name}",
+            "",
+            "[All themes](index.md) · [Home](../index.md)",
+            "",
+        ]
+        for paper in papers:
+            lines.extend(render_theme_paper_item(paper))
+        return "\n".join(lines)
+
+    heading = meta.get("title") or name
+    lines = [
+        f"# {heading}",
         "",
         "[All themes](index.md) · [Home](../index.md)",
         "",
     ]
 
-    for paper in papers:
-        title = paper["title"]
-        slug = paper["slug"]
-        summary = paper["summary"]
-        themes = paper.get("themes", [])
-        links = [f"[Open Page](../papers/{slug}.md)", *action_links(paper, prefix="../")]
+    subtitle = meta.get("subtitle", "").strip()
+    description = meta.get("description", "").strip()
+    if subtitle or description:
         lines.extend(
             [
-                f"- **[{title}](../papers/{slug}.md)**",
-                f"  Date: {paper_date_label(paper)}",
-                f"  {summary}",
-                f"  {chips(themes, prefix='../')}",
-                f"  {' · '.join(links)}",
+                "<section class=\"journal-intro\" markdown>",
+                "",
+            ]
+        )
+        if subtitle:
+            lines.extend([f"**{subtitle}**", ""])
+        if description:
+            lines.extend([description, ""])
+        lines.extend(
+            [
+                "</section>",
                 "",
             ]
         )
 
+    by_slug = {p["slug"]: p for p in papers}
+    placed_slugs: set[str] = set()
+    sections = meta.get("sections", [])
+
+    for section in sections:
+        sec_papers = [
+            by_slug[s]
+            for s in section.get("slugs", [])
+            if s in by_slug and s not in placed_slugs
+        ]
+        if not sec_papers:
+            continue
+        placed_slugs.update(p["slug"] for p in sec_papers)
+        lines.extend(
+            [
+                f"## {section['title']}",
+                "",
+            ]
+        )
+        blurb = section.get("blurb", "").strip()
+        if blurb:
+            lines.extend([f"*{blurb}*", ""])
+        for paper in sec_papers:
+            lines.extend(render_theme_paper_item(paper))
+
+    remaining = [p for p in papers if p["slug"] not in placed_slugs]
+    if remaining:
+        if placed_slugs:
+            lines.extend(["## Additional Papers", ""])
+        for paper in remaining:
+            lines.extend(render_theme_paper_item(paper))
+
     return "\n".join(lines)
 
 
-def home_page(site: dict, papers: list[dict]) -> str:
+def home_page(
+    site: dict,
+    papers: list[dict],
+    mapping: dict[str, dict] | None = None,
+    themes_meta: dict[str, dict] | None = None,
+) -> str:
     title = site.get("title", "Journal of Bjorn")
     tagline = site.get("tagline", "")
     intro = site.get("intro", "")
@@ -485,6 +583,23 @@ def home_page(site: dict, papers: list[dict]) -> str:
             "",
             "## Browse by Theme",
             "",
+        ]
+    )
+
+    if mapping and themes_meta:
+        for slug, meta in themes_meta.items():
+            if meta.get("featured") and slug in mapping:
+                name = meta.get("title") or mapping[slug]["name"]
+                count = len(mapping[slug]["papers"])
+                subtitle = meta.get("subtitle", "").strip()
+                lines.append(
+                    f"- **Featured Series:** [{name} ({count} papers)](themes/{slug}.md)"
+                    + (f" — {subtitle}" if subtitle else "")
+                )
+                lines.append("")
+
+    lines.extend(
+        [
             "[Open themes index](themes/index.md)",
             "",
         ]
@@ -495,6 +610,7 @@ def home_page(site: dict, papers: list[dict]) -> str:
 def main() -> None:
     data = json.loads(CATALOG.read_text(encoding="utf-8"))
     site = data.get("site", {})
+    themes_meta = data.get("themes_meta", {})
     papers = published_papers(data)
     month_groups = paper_month_groups(papers)
     year_groups = paper_year_groups(papers)
@@ -516,7 +632,10 @@ def main() -> None:
         old.unlink()
 
     # Generate landing page and index pages.
-    (DOCS / "index.md").write_text(home_page(site, papers), encoding="utf-8")
+    (DOCS / "index.md").write_text(
+        home_page(site, papers, mapping=mapping, themes_meta=themes_meta),
+        encoding="utf-8",
+    )
     (PAPERS_DIR / "index.md").write_text(papers_index(papers), encoding="utf-8")
     (PAPERS_DIR / "alphabetical.md").write_text(
         papers_alphabetical_page(papers), encoding="utf-8"
@@ -540,7 +659,9 @@ def main() -> None:
             papers_by_year_page(year, items), encoding="utf-8"
         )
 
-    (THEMES_DIR / "index.md").write_text(themes_index(mapping), encoding="utf-8")
+    (THEMES_DIR / "index.md").write_text(
+        themes_index(mapping, themes_meta=themes_meta), encoding="utf-8"
+    )
 
     # Generate one page per paper.
     for paper in papers:
@@ -550,7 +671,9 @@ def main() -> None:
     # Generate one page per theme.
     for item in mapping.values():
         slug = item["slug"]
-        (THEMES_DIR / f"{slug}.md").write_text(theme_page(item), encoding="utf-8")
+        (THEMES_DIR / f"{slug}.md").write_text(
+            theme_page(item, meta=themes_meta.get(slug)), encoding="utf-8"
+        )
 
 
 if __name__ == "__main__":
