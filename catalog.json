@@ -937,7 +937,7 @@
       "pdf": "epstein-zorro-ranch-report-digested.pdf",
       "source_pdf": "New-Mexico-Survivors-Truth-Commission-Final-Report.pdf",
       "website_url": "apps/epstein-zorro-ranch-report-digested/index.html",
-      "summary": "A digest of the New Mexico Survivors Truth Commission report with an interactive guide to people, allegations and evidence. AI extracted the information under human guidance and may have made errors. Read the full commission report for details.",
+      "summary": "A digest of the New Mexico Survivors Truth Commission report with an analysis of all 18 recommendations and an interactive guide to people, allegations and evidence. AI extracted the information under human guidance and may have made errors. Read the full commission report for details.",
       "themes": [
         "New Mexico",
         "Public accountability"
@@ -945,7 +945,7 @@
       "published": true,
       "date": "2026-12-31",
       "date_source": "latex_version_file",
-      "date_evidence": "version.tex: 2026-12-31-16:59:55-CET-1c6662c0-main",
+      "date_evidence": "version.tex: 2026-12-31-17:16:47-CET-1c6662c0-main",
       "order": 490
     }
   ],

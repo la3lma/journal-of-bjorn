@@ -512,7 +512,7 @@ One last thing: You might see me toggle between Bjørn and Bjorn. I have no desi
 -   [![Epstein at Zorro Ranch preview](assets/thumbs/epstein-zorro-ranch-report-digested.png)](papers/epstein-zorro-ranch-report-digested.md)
     **[Epstein at Zorro Ranch](papers/epstein-zorro-ranch-report-digested.md)**
 
-    A digest of the New Mexico Survivors Truth Commission report with an interactive guide to people, allegations and evidence. AI extracted the information under human guidance and may have made errors. Read the full commission report for details.
+    A digest of the New Mexico Survivors Truth Commission report with an analysis of all 18 recommendations and an interactive guide to people, allegations and evidence. AI extracted the information under human guidance and may have made errors. Read the full commission report for details.
 
     *Date: 2026-12-31*
 
