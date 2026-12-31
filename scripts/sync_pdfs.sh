@@ -17,6 +17,8 @@ published = [x for x in data.get('papers', []) if x.get('published', True)]
 published.sort(key=lambda x: (x.get('order', 10000), x.get('title', '')))
 for item in published:
     print(item['pdf'])
+    if source := item.get('source_pdf'):
+        print(source)
 PY
 )
 

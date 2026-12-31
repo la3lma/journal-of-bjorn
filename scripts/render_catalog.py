@@ -123,6 +123,10 @@ def action_links(paper: dict, prefix: str = "", download_label: str = "Download"
         f"<a href=\"{prefix}pdf/{pdf}\" download>{download_label}</a>",
     ]
 
+    website_url = paper.get("website_url", "").strip()
+    if website_url:
+        links.insert(0, f"[Open interactive report]({prefix}{website_url})")
+
     simulator_url = paper.get("simulator_url", "").strip()
     if simulator_url:
         links.insert(0, f"[Open Simulator]({prefix}{simulator_url})")
